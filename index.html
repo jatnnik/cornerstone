@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://rsms.me/" />
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
+    <title>hujiko preview</title>
+
+    <style>
+      @import "css/styles.css";
+
+      /* == COMPOSITIONS == */
+      @import "css/compositions/cluster.css";
+      @import "css/compositions/flow.css";
+      @import "css/compositions/region.css";
+      @import "css/compositions/wrapper.css";
+
+      /* == UTILITIES == */
+
+      /* == BLOCKS == */
+      @import "css/blocks/prose.css";
+
+      :root {
+        --font-base: "Inter", sans-serif;
+        font-feature-settings:
+          "liga" 1,
+          "calt" 1;
+      }
+
+      @supports (font-variation-settings: normal) {
+        :root {
+          --font-base: "InterVariable", sans-serif;
+        }
+      }
+
+      :is(h1, h2, h3, h4, h5, h6) {
+        color: var(--color-primary);
+        letter-spacing: var(--tracking-compact);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header" style="padding-block-start: var(--space-l-xl)">
+      <div class="wrapper">
+        <div class="site-header__container repel">
+          <span><strong>🏗️ hujiko</strong></span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="wrapper">
+        <div id="toc" class="region flow prose">
+          <h2>Table of Contents</h2>
+          <ul>
+            <li><a href="#typography">Typography</a></li>
+            <li><a href="#links">Links</a></li>
+            <li><a href="#buttons">Buttons</a></li>
+          </ul>
+        </div>
+
+        <div class="region flow prose">
+          <h2 id="Typography">Typography</h2>
+
+          <h1 style="--flow-space: var(--space-l-xl); color: var(--color-fg)">
+            h1 Heading 1
+          </h1>
+          <h2 style="color: var(--color-fg)">h2 Heading 2</h2>
+          <h3 style="color: var(--color-fg)">h3 Heading 3</h3>
+          <h4 style="color: var(--color-fg)">h4 Heading 4</h4>
+
+          <div class="flow" style="margin-block-start: var(--space-l-xl)">
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+              Consequatur ullam assumenda, commodi soluta sint officiis
+              reiciendis veritatis hic. Incidunt porro a inventore mollitia
+              debitis, accusantium exercitationem! Eveniet fugiat ducimus
+              dolores?
+            </p>
+
+            <ul role="list">
+              <li>List item 1</li>
+              <li>List item 2</li>
+              <li>List item 3</li>
+            </ul>
+
+            <ul>
+              <li>List item 1</li>
+              <li>List item 2</li>
+              <li>List item 3</li>
+            </ul>
+
+            <ol>
+              <li>List item</li>
+              <li>List item</li>
+              <li>List item</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="region flow prose">
+          <h2 id="links">Links</h2>
+          <p>
+            Links look <a href="#">like this</a>. There's also a
+            <code>[data-variant="minimal"]</code> variant that looks
+            <a href="#" data-variant="minimal">like this</a>.
+          </p>
+        </div>
+
+        <div class="region flow prose">
+          <h2 id="buttons">Buttons</h2>
+          <div class="cluster">
+            <button>Default button</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

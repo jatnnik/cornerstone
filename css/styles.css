@@ -1,0 +1,97 @@
+/* Global styles with low specificity */
+@import "global/reset.css";
+@import "global/variables.css";
+
+/* == BODY == */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-base);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-base);
+  margin: 0;
+}
+
+/* == HEADINGS == */
+:where(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--font-display);
+  font-weight: var(--font-weight-bold);
+  margin-block: 0;
+}
+
+:where(h1) {
+  font-size: var(--font-size-2xl);
+}
+
+:where(h2) {
+  font-size: var(--font-size-xl);
+}
+
+:where(h3) {
+  font-size: var(--font-size-l);
+}
+
+:where(h4, h5, h6) {
+  font-size: var(--font-size-m);
+}
+
+/* == LINKS == */
+a:not([class]) {
+  color: var(--text-decoration-color);
+  text-decoration-line: var(--text-decoration-line);
+  text-decoration-style: var(--text-decoration-style);
+  text-decoration-thickness: var(--text-decoration-thickness);
+  text-underline-offset: var(--text-decoration-offset);
+}
+
+a[data-variant="minimal"] {
+  color: currentColor;
+  text-decoration: none;
+}
+
+a[data-variant="minimal"]:hover {
+  text-decoration-line: var(--text-decoration-line);
+  text-decoration-style: var(--text-decoration-style);
+  text-decoration-thickness: var(--text-decoration-thickness);
+  text-underline-offset: var(--text-decoration-offset);
+}
+
+/* == BUTTONS == */
+/* See blocks/button.css */
+:where(button) {
+  cursor: pointer;
+}
+
+/* == IMAGES == */
+:where(img) {
+  height: auto;
+  max-width: 100%;
+}
+
+/* == LISTS == */
+:where(ul:not([role="list"])) {
+  padding-inline-start: 1.7ch;
+}
+
+:where(ol:not([role="list"])) {
+  padding-inline-start: 2.3ch;
+}
+
+:where(ul[role="list"], ol[role="list"]) {
+  padding-inline-start: 0;
+}
+
+/* == LINE HEIGHTS == */
+:where(h1, h2, h3, h4, button, input, label) {
+  line-height: var(--line-height-compact);
+}
+
+/* == SELECTION == */
+::selection {
+  background: var(--color-selection-bg);
+  color: var(--color-selection-fg);
+}

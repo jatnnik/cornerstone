@@ -1,0 +1,7 @@
+.region {
+  padding-block: var(--region-space, var(--space-l-xl));
+}
+
+.region + .region {
+  padding-block-start: 0;
+}

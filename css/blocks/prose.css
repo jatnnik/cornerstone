@@ -1,0 +1,16 @@
+.prose {
+  --flow-space: var(--space-s-m);
+  line-height: var(--line-height-loose);
+}
+
+.prose :is(p, ul:not([class]), ol:not([class])) {
+  max-width: var(--measure-prose, 65ch);
+}
+
+.prose :is(p) {
+  text-wrap: pretty;
+}
+
+.prose :is(h2, h3, h4) {
+  --flow-space: var(--space-l-xl);
+}

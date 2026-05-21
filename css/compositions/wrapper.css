@@ -1,0 +1,5 @@
+.wrapper {
+  margin-inline: auto;
+  max-width: var(--measure-wrapper-max-width);
+  padding-inline: var(--measure-wrapper-gutter, var(--measure-gutter));
+}
